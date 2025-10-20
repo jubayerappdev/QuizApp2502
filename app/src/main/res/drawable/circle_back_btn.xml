@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <solid
+        android:color="#FF5722"
+        />
+    <size
+        android:width="200dp"
+        android:height="200dp"
+        />
+    <corners
+        android:radius="100dp"
+        />
+    <stroke
+        android:dashWidth="2dp"
+        android:dashGap="2dp"
+        android:width="2dp"
+        android:color="@color/white"
+        />
+
+</shape>
