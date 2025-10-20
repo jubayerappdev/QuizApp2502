@@ -36,7 +36,7 @@ class PlayActivity : AppCompatActivity() {
                 )
                 if (selectedIndex!= -1){
                     viewModel.checkAnswer(selectedIndex)
-                    setNextQuestion()
+//                    setNextQuestion()
                 }else{
                     Toast.makeText(this@PlayActivity, "Please Select any option!!", Toast.LENGTH_LONG).show()
                 }
@@ -59,23 +59,23 @@ class PlayActivity : AppCompatActivity() {
 
     }
 
-    private fun setNextQuestion() {
-
-        val nextQuestion = viewModel.setNextQuestion()
-
-        if (nextQuestion != null){
-             showCurrentQuestion()
-        }else{
-            val resultIntent = Intent(this@PlayActivity, ResultActivity::class.java)
-            resultIntent.putExtra("score", viewModel.getScore())
-            startActivity(resultIntent)
-            finish()
-        }
-
-
-
-
-    }
+//    private fun setNextQuestion() {
+//
+//        val nextQuestion = viewModel.setNextQuestion()
+//
+//        if (nextQuestion != null){
+//             showCurrentQuestion()
+//        }else{
+//            val resultIntent = Intent(this@PlayActivity, ResultActivity::class.java)
+//            resultIntent.putExtra("score", viewModel.getScore())
+//            startActivity(resultIntent)
+//            finish()
+//        }
+//
+//
+//
+//
+//    }
 
 
 }
